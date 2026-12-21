@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mayur Chopra — Founder’s Office, business operations, strategy and analytics. Practical guidance for people building a career in the Founder’s Office." />
+  <title>Mayur Chopra — The Founder’s Office Playbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#18211f;--muted:#66716d;--paper:#f5f5f0;--white:#fff;--green:#244b3e;--lime:#c7e36a;--line:#dfe3dc;--serif:Georgia,serif}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    header{height:78px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:rgba(245,245,240,.92);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+    nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.7px}.brand span{color:var(--green)}
+    .links{display:flex;gap:28px;align-items:center;font-size:13px;font-weight:600;color:#4c5752}.links a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:3px;background:var(--green);color:#fff;font-weight:700;font-size:13px;transition:.2s}.btn:hover{transform:translateY(-2px);background:#17392e}.btn.light{background:var(--lime);color:var(--ink)}.btn.outline{background:transparent;border:1px solid var(--green);color:var(--green)}
+    .hero{padding:92px 0 78px;background:var(--paper)}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:700;color:var(--green);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:26px;height:1px;background:var(--green)}
+    h1,h2,h3,p{margin-top:0}h1{font:800 clamp(48px,7vw,84px)/1.02 Manrope,sans-serif;letter-spacing:-5px;max-width:850px;margin:24px 0}.hero h1 em{font-family:var(--serif);font-weight:400;color:var(--green)}.lead{font-size:18px;max-width:640px;color:var(--muted);line-height:1.7}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:32px 0 58px}
+    .hero-bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;justify-content:space-between;gap:30px;align-items:center}.hero-bottom small{color:var(--muted);font-size:12px}.proof{display:flex;gap:28px;flex-wrap:wrap}.proof strong{font:700 14px Manrope}.proof span{display:block;color:var(--muted);font-size:11px}
+    .dark{background:var(--green);color:white;padding:88px 0}.dark .eyebrow{color:var(--lime)}.dark .eyebrow:before{background:var(--lime)}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:42px}.section-head h2{font:700 clamp(32px,4vw,50px)/1.1 Manrope;letter-spacing:-2px;max-width:560px;margin:16px 0 0}.section-head p{max-width:390px;color:var(--muted);margin:0}.dark .section-head p{color:#c6d2cc}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:28px;background:#fff;border:1px solid var(--line);min-height:230px}.card .num{font-size:11px;color:var(--green);font-weight:700;letter-spacing:1px}.card h3{font:700 20px Manrope;margin:28px 0 10px}.card p{font-size:14px;color:var(--muted);margin:0}
+    .about{padding:92px 0}.about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:90px;align-items:center}.portrait{min-height:480px;background:linear-gradient(145deg,#d9ded3,#aebcaf);position:relative;display:flex;align-items:end;padding:28px;overflow:hidden}.portrait:before{content:"MC";font:800 180px Manrope;color:rgba(36,75,62,.12);position:absolute;right:0;top:35px;letter-spacing:-18px}.portrait-note{position:relative;background:var(--paper);padding:18px 20px;max-width:260px;font-size:12px;color:var(--muted)}.about h2{font:700 clamp(34px,4vw,48px)/1.1 Manrope;letter-spacing:-2px;margin:18px 0}.about p{color:var(--muted)}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.tag{border:1px solid var(--line);padding:8px 11px;font-size:11px;font-weight:600;color:#47534d}
+    .method{padding:88px 0;background:#e9ede5}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:42px}.step{border-top:1px solid #aeb9ad;padding-top:18px}.step b{font:700 12px Manrope;color:var(--green)}.step h3{font:700 18px Manrope;margin:20px 0 8px}.step p{font-size:13px;color:var(--muted)}
+    .story{padding:90px 0}.story-box{background:#fff;padding:44px;display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.story-box h2{font:700 38px/1.1 Manrope;letter-spacing:-1.7px;margin:12px 0}.story-box p{color:var(--muted)}.story-list{display:grid;gap:18px}.story-item{border-bottom:1px solid var(--line);padding-bottom:16px}.story-item strong{display:block;font:700 15px Manrope;margin-bottom:4px}.story-item span{font-size:13px;color:var(--muted)}
+    .consult{background:var(--green);color:#fff;padding:88px 0}.consult-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.consult h2{font:700 clamp(38px,5vw,58px)/1.05 Manrope;letter-spacing:-2px;margin:18px 0}.consult p{color:#c6d2cc;max-width:470px}.booking{background:#fff;color:var(--ink);padding:28px}.booking h3{font:700 20px Manrope}.booking p{color:var(--muted);font-size:13px}.booking-placeholder{border:1px dashed #aab7ad;background:#f6f8f4;padding:26px;text-align:center;margin:20px 0;color:var(--muted);font-size:13px}.booking-placeholder strong{display:block;color:var(--green);margin-bottom:6px}.booking .btn{width:100%}
+    footer{padding:28px 0;background:#152d25;color:#d4ddd7;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{color:var(--lime)}
+    @media(max-width:800px){.links a:not(.btn){display:none}.hero{padding:65px 0 55px}h1{letter-spacing:-3px}.hero-bottom,.section-head{display:block}.proof{margin-top:22px}.grid{grid-template-columns:1fr}.about-grid,.story-box,.consult-grid{grid-template-columns:1fr;gap:34px}.portrait{min-height:340px}.steps{grid-template-columns:1fr 1fr}.story-box{padding:28px}.dark,.about,.method,.story,.consult{padding:64px 0}}
+    @media(max-width:480px){.wrap{width:min(100% - 32px,1160px)}.steps{grid-template-columns:1fr}.hero-actions .btn{width:100%}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">MAYUR <span>CHOPRA.</span></a>
+  <div class="links"><a href="#about">About</a><a href="#playbook">Playbook</a><a href="#experience">Experience</a><a class="btn" href="#consult">Book a consultation ↗</a></div>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Founder’s Office · Business Operations · Strategy</div>
+  <h1>Make the move into the <em>Founder’s Office</em> with clarity.</h1>
+  <p class="lead">I’m Mayur Chopra. I work at the intersection of business operations, strategy, finance and execution — and share practical lessons for people who want to build a meaningful career in the Founder’s Office.</p>
+  <div class="hero-actions"><a class="btn" href="#consult">Book a 1:1 consultation ↗</a><a class="btn outline" href="#playbook">Explore the playbook ↓</a></div>
+  <div class="hero-bottom"><small>Practical insight, not generic career advice.</small><div class="proof"><div><strong>Founder’s Office</strong><span>Operating experience</span></div><div><strong>FMCG & Startups</strong><span>Cross-sector exposure</span></div><div><strong>Strategy to execution</strong><span>Hands-on perspective</span></div></div></div>
+</div></section>
+
+<section class="dark" id="playbook"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">What I help you understand</div><h2>The Founder’s Office is not a job title. It’s a way of operating.</h2></div><p>Learn how to connect leadership priorities with the work that moves a business forward — across functions, teams and numbers.</p></div>
+  <div class="grid">
+    <article class="card"><span class="num">01 / ROLE CLARITY</span><h3>Understand the role</h3><p>What a Founder’s Office actually does, how it differs from consulting or operations, and what founders expect from the role.</p></article>
+    <article class="card"><span class="num">02 / BUSINESS THINKING</span><h3>Think like an operator</h3><p>Build a working understanding of P&amp;L, unit economics, sales, distribution, manufacturing and business performance.</p></article>
+    <article class="card"><span class="num">03 / EXECUTION</span><h3>Turn ambiguity into action</h3><p>Structure unclear problems, align stakeholders, create useful MIS and drive projects through to measurable outcomes.</p></article>
+    <article class="card"><span class="num">04 / CAREER POSITIONING</span><h3>Position your experience</h3><p>Translate your background into a credible Founder’s Office narrative, including your CV, LinkedIn and interview stories.</p></article>
+    <article class="card"><span class="num">05 / ANALYTICS</span><h3>Use data to decide</h3><p>Know which metrics matter, how to build decision-ready dashboards and how to communicate insights to leadership.</p></article>
+    <article class="card"><span class="num">06 / GROWTH</span><h3>Build a growth path</h3><p>Identify capability gaps and create a practical development plan for strategy, business operations or general management.</p></article>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap about-grid">
+  <div class="portrait"><div class="portrait-note"><strong>Mayur Chopra</strong><br>Senior Executive — Founder’s Office<br>Business operations · Strategy · Analytics</div></div>
+  <div><div class="eyebrow">A little about me</div><h2>I’ve learned that the real work begins after the strategy slide.</h2>
+    <p>My professional journey has taken me through startup operations, deep-tech material science and the FMCG sector. Along the way, I’ve worked on commercialisation, business planning, product and market initiatives, financial analysis, manufacturing questions and cross-functional execution.</p>
+    <p>Today, I work as Senior Executive — Founder’s Office at Puran Chand Jain &amp; Sons Pvt. Ltd., engaging with business priorities across operations, finance, sales and distribution, supply chain and strategic projects.</p>
+    <p>This platform is where I share what I’m learning — honestly, practically and without pretending there is one formula for succeeding in the Founder’s Office.</p>
+    <div class="tags"><span class="tag">Business operations</span><span class="tag">FMCG</span><span class="tag">Financial analysis</span><span class="tag">MIS & analytics</span><span class="tag">GTM</span><span class="tag">Project execution</span></div>
+  </div>
+</div></section>
+
+<section class="method" id="method"><div class="wrap">
+  <div class="eyebrow">How I approach the work</div><div class="section-head"><h2>From a vague business problem to a clear next step.</h2><p>A simple operating loop I use to think through cross-functional work. The details change; the discipline stays.</p></div>
+  <div class="steps">
+    <div class="step"><b>01 — FRAME</b><h3>Define the problem</h3><p>Clarify the outcome, constraints, stakeholders and what success should look like.</p></div>
+    <div class="step"><b>02 — UNDERSTAND</b><h3>Get close to the data</h3><p>Build the fact base: process, numbers, customer context and root causes.</p></div>
+    <div class="step"><b>03 — ALIGN</b><h3>Bring people together</h3><p>Translate the analysis into options, trade-offs, ownership and timelines.</p></div>
+    <div class="step"><b>04 — EXECUTE</b><h3>Track the outcome</h3><p>Follow through, remove blockers and measure whether the change worked.</p></div>
+  </div>
+</div></section>
+
+<section class="story" id="experience"><div class="wrap"><div class="story-box">
+  <div><div class="eyebrow">Experience in context</div><h2>Different industries. One consistent question.</h2><p>How do you help a business move from an important idea to an outcome that can be seen in its numbers and operations?</p></div>
+  <div class="story-list">
+    <div class="story-item"><strong>Puran Chand Jain &amp; Sons Pvt. Ltd. — Senior Executive, Founder’s Office</strong><span>FMCG · Business planning, financial analysis, sales and distribution, supply chain, MIS and cross-functional projects.</span></div>
+    <div class="story-item"><strong>Nanosafe Solutions — Manager, Founder’s Office</strong><span>Deep-tech materials · Product commercialisation, GTM, business development and strategic initiatives.</span></div>
+    <div class="story-item"><strong>Vecros Technologies — Operations</strong><span>Technology startup · Operations, projects and marketing initiatives in the drone ecosystem.</span></div>
+  </div>
+</div></div></section>
+
+<section class="consult" id="consult"><div class="wrap consult-grid">
+  <div><div class="eyebrow">Let’s make your next move deliberate</div><h2>Have a Founder’s Office question? Let’s work through it.</h2><p>Book a focused 1:1 conversation if you’re exploring the role, preparing to transition, or trying to make sense of what the job demands in practice.</p>
+    <p><strong>Good fit for:</strong> early-career professionals, operators moving into strategy roles, and candidates preparing for Founder’s Office interviews.</p>
+  </div>
+  <div class="booking"><h3>Book a consultation</h3><p>A focused conversation to understand your background, clarify your goal and identify practical next steps.</p>
+    <div class="booking-placeholder"><strong>Booking calendar will appear here</strong>Connect your Calendly or another scheduling link to activate appointment booking.</div>
+    <a class="btn" href="mailto:mayur5chopra@gmail.com?subject=Founder%27s%20Office%20Consultation">Request a consultation by email ↗</a>
+    <p style="margin:14px 0 0;font-size:11px">Please include your current role, experience and what you’d like help with.</p>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Mayur Chopra. Built around practical learning and execution.</span><span><a href="mailto:mayur5chopra@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/mayurchopra/" target="_blank" rel="noreferrer">LinkedIn ↗</a></span></div></footer>
+</body></html>
