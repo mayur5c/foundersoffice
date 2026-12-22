@@ -1,0 +1,9 @@
+{
+  "install": "npm install --no-audit --no-fund --no-package-lock",
+  "terminals": [
+    {
+      "name": "dev",
+      "command": "npm run dev"
+    }
+  ]
+}
